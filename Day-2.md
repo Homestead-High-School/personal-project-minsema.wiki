@@ -1,4 +1,4 @@
-# Day 2 (11/10)
+# Day 2 (11/9)
 ## During Class
 ### Devising a System
 I spent the first 15 minutes of class setting up the system I would use to take notes. I decided I would use Chrome Canvas as a medium, and upload the individual pages of notes as images to Files on my Chromebook as I finished them, to use in my daily wikis.
