@@ -15,4 +15,5 @@ For the following 25 minutes, I repeated the process with VerbNet, with slightly
 * a set of semantic descriptions such as "animate", "human", and "organization", in which restrictions on the types of thematic roles allowed by words' arguments may be imposed
 
 The notes for all three are below:
+
 ![More Corpi (Day 3)](https://user-images.githubusercontent.com/112722836/202537150-d88e43fd-c4b6-4441-aa6c-e36a52406a20.png)
