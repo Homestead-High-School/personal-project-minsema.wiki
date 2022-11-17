@@ -1,7 +1,7 @@
 # Day 2 (11/9)
 ## During Class
 ### Devising a System
-I spent the first 15 minutes of class setting up the system I would use to take notes. I decided I would use Chrome Canvas as a medium, and upload the individual pages of notes as images to Files on my Chromebook as I finished them, to use in my daily wikis.
+I spent the first 15 minutes of class setting up the system I would use to take notes. I decided I would use Chrome Canvas as a medium, and upload the individual pages of notes as images to Files on my Chromebook as I finished them, to use in my daily wikis. I also decided that I would keep a series of note pages with only definitions of new terms I came across.
 
 ### NLP History
 Then, for the next 35 minutes, I learned about the history of Natural Language Processing, including the phases it has been through throughout its inception and growth. I learned about and took two pages of notes on its four phases-- machine translation, AI-influenced, grammatico-logical, and lexical & corpus-- which span from the early 1950s to today. The notes from this are as follows:
