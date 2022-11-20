@@ -12,9 +12,8 @@ For the next 20 minutes, I learned about the phrase structure/constituency varie
 For the next 20 minutes after that, I learned about dependency grammar, essentially the opposite of phrase structure/constituency grammar. I learned its fundamentals, as well as its graphical representation using an example sentence. All is in the notes:
 > ![Dependency Grammar (Day 7)](https://user-images.githubusercontent.com/112722836/202928034-d974401b-4377-4cf8-869b-2cb2c18765e3.png)
 ## Next Phases
-For the last part of class (20-25 minutes), I began brainstorming ideas for how I would present my learning. I came up with many possibilities, including:
+For the last part of class (20-25 minutes), I began brainstorming ideas for how I would present my learning. I settled on an interactive website, with a different page for each topic learned and links to quizzes and possibly practices to demonstrate what the task of natural language processing might look like if done by hand. I came up with many possibilities before this point, including:
 * a slideshow
 * a poster
 * an interactive Google Site
-* a survey
-I settled on an interactive website, with a different page for each topic learned and links to quizzes and possibly practices to demonstrate what the task of natural language processing might look like if done by hand.
+* quizzes/games
