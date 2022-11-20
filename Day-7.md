@@ -1,4 +1,7 @@
 # Day 7 (11/15)
+
+***
+
 ## Morphemes and Morphological Parsing, cont.
 I used the first 10 minutes to finish learning about morphemes and morphological parsing, including the use of morphological parsing and the requirements for building this kind of parser. These are in my notes:
 > ![Morphemes   Morphological Parsing (Days 5   6)](https://user-images.githubusercontent.com/112722836/202929119-f14661d9-608d-4120-b9ec-a37b79dcf9c1.png)
