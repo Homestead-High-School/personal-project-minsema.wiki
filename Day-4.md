@@ -1,4 +1,7 @@
 # Day 4 (11/11)
+
+***
+
 ## PropBank
 For the first 5 minutes, I took notes from the tutorial on PropBanks and then spent the next 15 minutes looking up vocabulary and doing general research on what uses corpi have. I learned that PropBanks are annotated with verbal prepositions and their arguments (the words they can be followed by), are verb-oriented, and deal with syntactic processing while also helping with semantic role labeling (annotating words with their meanings).
 ## WordNet
@@ -16,4 +19,4 @@ For the following 25 minutes, I repeated the process with VerbNet, with slightly
 
 The notes for all three are below:
 
-![More Corpi (Day 3)](https://user-images.githubusercontent.com/112722836/202537150-d88e43fd-c4b6-4441-aa6c-e36a52406a20.png)
+> ![More Corpi (Day 3)](https://user-images.githubusercontent.com/112722836/202537150-d88e43fd-c4b6-4441-aa6c-e36a52406a20.png)
